@@ -159,7 +159,7 @@ uv run python scripts/_draw_pipeline_llm.py
 Few-shot trong `assets/examples/` được sinh từ `scripts/_write_examples.py` (sửa script rồi chạy lại,
 không sửa tay file `.md`).
 
-## Docker (bản nộp cuối)
+## Docker
 
 Thể lệ: chấm bằng **Docker image chạy offline** (không mạng, không API ngoài), mount tập test tại
 `/data` (chỉ đọc), thu `/result/submission.jsonl`; toàn bộ tập private (~500 câu) trong **6 giờ**
